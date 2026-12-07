@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Hi there, I'm Vibesh Mourya 👋
@@ -214,32 +213,3 @@ I am always open to discussing software engineering opportunities, AI/ML researc
   <h3>Designed with precision &amp; care.</h3>
   <p><em>Always learning. Always building.</em></p>
 </div>
-
----
-
-## 🎓 Education
-
-- **Master of Computer Applications (MCA)** — Presidency University *(2025–2027)*
-- **Bachelor of Computer Applications (BCA)** — Completed in 2025
-
-## 🌟 Additional Project Highlights
-
-The following are additional project areas and builds beyond the projects listed above:
-
-- **🍲 Annadhara / FoodBridge — Surplus Food Rescue:** A full-stack application concept focused on connecting surplus food with people and communities who can use it. The project uses a Node.js/Express backend and MongoDB Atlas.
-- **🛡️ Prahar — AI/ML Phishing Detection:** A security-focused project combining machine-learning-based phishing detection with an application backend. The technology stack includes Python, Scikit-learn, XGBoost, FastAPI, Java, Spring Boot and MySQL.
-- **🎓 QuizLive / Quizora — Live Quiz Platform:** A quiz application built around a React and Tailwind CSS frontend with a Java Spring Boot backend.
-- **📹 Garud Drishti — Intelligent Video Analytics:** An AI-based video analytics project exploring intelligent video processing and analysis workflows.
-- **⚖️ NYAYA MITRA — Multilingual Legal & Government Notice Assistant:** An AI-powered project concept focused on making legal and government notice information more accessible across languages.
-
-## 🧩 Engineering Strengths
-
-- **End-to-end development:** Connecting frontend interfaces, backend services, APIs and databases into complete application workflows.
-- **Applied AI/ML:** Exploring practical uses of machine learning, computer vision and intelligent automation.
-- **Problem-solving:** Breaking complex requirements into manageable components, testing assumptions and iterating on implementation.
-- **Security awareness:** Considering input validation, authentication, safe URL handling and secure application design.
-- **Continuous learning:** Building through hands-on projects, technical experimentation and refinement.
-
-## 📬 Open to Opportunities
-
-I welcome opportunities to contribute to software development, AI/ML, computer vision and cybersecurity-focused projects. I am also interested in internships, collaborative development, open-source contributions and learning from engineering teams.
