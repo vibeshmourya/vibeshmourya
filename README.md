@@ -364,7 +364,7 @@ I am always open to discussing software engineering opportunities, AI/ML researc
     <img src="https://img.shields.io/badge/Repositories-Explore-161B22?style=for-the-badge&logo=github"/>
   </a>
   <a href="https://gitshine.com/stats/vibeshmourya">
-    <img src="https://img.shields.io/badge/Full%20Analytics-View%20Dashboard-6C63FF?style=for-the-badge&logo=googleanalytics"/>
+    <!-- <img src="https://img.shields.io/badge/Full%20Analytics-View%20Dashboard-6C63FF?style=for-the-badge&logo=googleanalytics"/> -->
   </a>
 </p>
 
