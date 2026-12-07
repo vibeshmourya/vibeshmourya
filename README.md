@@ -334,6 +334,7 @@ A computer vision-based attendance project that uses facial recognition to ident
 <!--    CERTIFICATIONS & ACHIEVEMENTS WALL    -->
 <!-- ======================================== -->
 
+
 <h2 align="center">🏆 Certifications & Achievements</h2>
 
 <p align="center">
@@ -345,22 +346,18 @@ A computer vision-based attendance project that uses facial recognition to ident
 <table align="center">
 <tr>
 <td align="center" width="50%">
-  <a href="./assets/digital-101-journey.webp">
-    <img src="./assets/digital-101-journey.webp"
-         width="100%" alt="Digital 101 Journey Certificate"/>
+  <a href="./assets/digital-101-journey.png">
+    <img src="./assets/digital-101-journey.png" width="100%" alt="Digital 101 Journey Certificate"/>
   </a>
-  <br/>
-  <b>Digital 101 Journey</b><br/>
+  <br/><b>Digital 101 Journey</b><br/>
   FutureSkills Prime · NASSCOM · AICTE<br/>
   <sub>December 2022</sub>
 </td>
 <td align="center" width="50%">
-  <a href="./assets/ethical-hacking-tutedude.webp">
-    <img src="./assets/ethical-hacking-tutedude.webp"
-         width="100%" alt="Ethical Hacking Certificate"/>
+  <a href="./assets/ethical-hacking-tutedude.png">
+    <img src="./assets/ethical-hacking-tutedude.png" width="100%" alt="Ethical Hacking Certificate"/>
   </a>
-  <br/>
-  <b>Ethical Hacking</b><br/>
+  <br/><b>Ethical Hacking</b><br/>
   Tutedude<br/>
   <sub>March 2026</sub>
 </td>
@@ -368,22 +365,18 @@ A computer vision-based attendance project that uses facial recognition to ident
 
 <tr>
 <td align="center" width="50%">
-  <a href="./assets/java-programming-fundamentals.webp">
-    <img src="./assets/java-programming-fundamentals.webp"
-         width="100%" alt="Java Programming Fundamentals Certificate"/>
+  <a href="./assets/java-programming-fundamentals.png">
+    <img src="./assets/java-programming-fundamentals.png" width="100%" alt="Java Programming Fundamentals Certificate"/>
   </a>
-  <br/>
-  <b>Java Programming Fundamentals</b><br/>
+  <br/><b>Java Programming Fundamentals</b><br/>
   Infosys Springboard<br/>
   <sub>March 2026</sub>
 </td>
 <td align="center" width="50%">
-  <a href="./assets/nptel-knowledge-management.webp">
-    <img src="./assets/nptel-knowledge-management.webp"
-         width="100%" alt="NPTEL Knowledge Management Certificate"/>
+  <a href="./assets/nptel-knowledge-management.png">
+    <img src="./assets/nptel-knowledge-management.png" width="100%" alt="NPTEL Knowledge Management Certificate"/>
   </a>
-  <br/>
-  <b>Knowledge Management — Elite</b><br/>
+  <br/><b>Knowledge Management — Elite</b><br/>
   NPTEL · IIT Kharagpur<br/>
   <sub>July–September 2026 · Score: 70%</sub>
 </td>
@@ -391,22 +384,18 @@ A computer vision-based attendance project that uses facial recognition to ident
 
 <tr>
 <td align="center" width="50%">
-  <a href="./assets/python-programming-geeksforgeeks.webp">
-    <img src="./assets/python-programming-geeksforgeeks.webp"
-         width="100%" alt="Python Programming Certificate"/>
+  <a href="./assets/python-programming-geeksforgeeks.png">
+    <img src="./assets/python-programming-geeksforgeeks.png" width="100%" alt="Python Programming Certificate"/>
   </a>
-  <br/>
-  <b>Python Programming</b><br/>
+  <br/><b>Python Programming</b><br/>
   GeeksforGeeks<br/>
   <sub>6-Week Self-Paced Course</sub>
 </td>
 <td align="center" width="50%">
-  <a href="./assets/unnati-soft-skills-certificate.webp">
-    <img src="./assets/unnati-soft-skills-certificate.webp"
-         width="100%" alt="Unnati Soft Skills Certificate"/>
+  <a href="./assets/unnati-soft-skills-certificate.png">
+    <img src="./assets/unnati-soft-skills-certificate.png" width="100%" alt="Unnati Soft Skills Certificate"/>
   </a>
-  <br/>
-  <b>Soft Skills Development</b><br/>
+  <br/><b>Soft Skills Development</b><br/>
   SGBS Unnati Foundation<br/>
   <sub>November–December 2024</sub>
 </td>
@@ -418,12 +407,10 @@ A computer vision-based attendance project that uses facial recognition to ident
 <table align="center">
 <tr>
 <td align="center">
-  <a href="./assets/blockchain-trilemma-certificate.webp">
-    <img src="./assets/blockchain-trilemma-certificate.webp"
-         width="85%" alt="Blockchain Trilemma Participation Certificate"/>
+  <a href="./assets/blockchain-trilemma-certificate.png">
+    <img src="./assets/blockchain-trilemma-certificate.png" width="85%" alt="Blockchain Trilemma Certificate"/>
   </a>
-  <br/>
-  <b>The Blockchain Trilemma</b><br/>
+  <br/><b>The Blockchain Trilemma</b><br/>
   Presidency University · PencilBitz<br/>
   <sub>December 2025 · Certificate of Participation</sub>
 </td>
@@ -433,6 +420,7 @@ A computer vision-based attendance project that uses facial recognition to ident
 <p align="center">
   <i>Committed to continuous learning and building practical skills.</i>
 </p>
+
 
 
 ---
