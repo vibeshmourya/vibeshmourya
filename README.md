@@ -316,14 +316,77 @@ I am always open to discussing software engineering opportunities, AI/ML researc
 
 </div>
 
-## 💻 Most Used Programming Languages
+
+<!-- ====================================== -->
+<!--       DEVELOPER ANALYTICS DASHBOARD    -->
+<!-- ====================================== -->
+
+<h2 align="center">📊 Developer Analytics Dashboard</h2>
 
 <p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vibeshmourya&theme=tokyonight"
-    alt="Most Used Programming Languages"
-  />
+  <i>My coding activity, language distribution and GitHub journey.</i>
 </p>
+
+<br/>
+
+<!-- MAIN DASHBOARD -->
+<p align="center">
+  <a href="https://gitshine.com/stats/vibeshmourya">
+    <img
+      src="https://gitshine.com/card/vibeshmourya?theme=tokyonight"
+      alt="Vibesh Mourya GitHub Analytics Dashboard"
+      width="100%"
+    />
+  </a>
+</p>
+
+<br/>
+
+<!-- QUICK LINKS -->
+<h3 align="center">🔎 Explore My Developer Profile</h3>
+
+<p align="center">
+  <a href="https://github.com/vibeshmourya">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/vibeshmourya?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-View%20All-2563EB?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://gitshine.com/stats/vibeshmourya">
+    <img src="https://img.shields.io/badge/Analytics-Full%20Dashboard-7C3AED?style=for-the-badge&logo=googleanalytics" />
+  </a>
+</p>
+
+<br/>
+
+<!-- LANGUAGE DETAILS -->
+<details>
+  <summary><b>💻 Explore Programming Languages</b></summary>
+  <br/>
+  <p align="center">
+    <img
+      src="https://ghstats.dev/api/card?username=vibeshmourya&theme=tokyonight"
+      alt="GitHub Language and Activity Statistics"
+      width="90%"
+    />
+  </p>
+</details>
+
+<!-- PROFILE INFORMATION -->
+<details>
+  <summary><b>📁 Explore My Repositories</b></summary>
+  <br/>
+  <p align="center">
+    <a href="https://github.com/vibeshmourya?tab=repositories">
+      <img src="https://img.shields.io/badge/Explore-All%20Repositories-161B22?style=for-the-badge&logo=github" />
+    </a>
+  </p>
+</details>
+
+<p align="center">
+  <sub>⚡ Automatically updated using public GitHub activity.</sub>
+</p>
+
 
 ---
 <!-- <hr/> -->
