@@ -291,33 +291,6 @@ A computer vision-based attendance project that uses facial recognition to ident
 ```
 
 ---
-
-## 💭 Engineering Philosophy
-
-> ### *"Build. Break. Learn. Improve. Repeat."*
->
-> I believe the strongest software is built through deliberate hands-on engineering — embracing complex problems, dissecting edge cases and failure modes, and continuously iterating toward secure, robust, and impactful solutions.
-
----
-
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-I am always open to discussing software engineering opportunities, AI/ML research collaborations, and open-source contributions.
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vibesh_Mourya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vibesh-mourya/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vibeshstr@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Website-Portfolio-0D1117?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vibesh-mourya-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vibeshmourya)
-
-</div>
-
-
-
 <!-- ===================================== -->
 <!--       GITHUB DEVELOPER DASHBOARD      -->
 <!-- ===================================== -->
@@ -368,12 +341,31 @@ I am always open to discussing software engineering opportunities, AI/ML researc
   </a>
 </p>
 
-<p align="center">
-  <sub>⚡ Statistics are based on publicly available GitHub activity.</sub>
-</p>
-
 ---
 <!-- <hr/> -->
+## 💭 Engineering Philosophy
+
+> ### *"Build. Break. Learn. Improve. Repeat."*
+>
+> I believe the strongest software is built through deliberate hands-on engineering — embracing complex problems, dissecting edge cases and failure modes, and continuously iterating toward secure, robust, and impactful solutions.
+
+---
+
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I am always open to discussing software engineering opportunities, AI/ML research collaborations, and open-source contributions.
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vibesh_Mourya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vibesh-mourya/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vibeshstr@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Website-Portfolio-0D1117?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vibesh-mourya-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vibeshmourya)
+
+</div>
 
 <div align="center">
   <h3>Designed with precision &amp; care.</h3>
