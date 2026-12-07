@@ -329,18 +329,6 @@ A computer vision-based attendance project that uses facial recognition to ident
 
 <br/>
 
-<!-- EXPLORE PROFILE -->
-<h3 align="center">🚀 Explore My GitHub</h3>
-
-<p align="center">
-  <a href="https://github.com/vibeshmourya?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-161B22?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://gitshine.com/stats/vibeshmourya">
-    <!-- <img src="https://img.shields.io/badge/Full%20Analytics-View%20Dashboard-6C63FF?style=for-the-badge&logo=googleanalytics"/> -->
-  </a>
-</p>
-
 ---
 <!-- <hr/> -->
 ## 💭 Engineering Philosophy
