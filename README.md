@@ -1,4 +1,4 @@
-<!-- <div align="center">
+<div align="center">
 
 # Hi there, I'm Vibesh Mourya 👋
 
@@ -15,44 +15,7 @@
 
 ---
 
-</div> -->
-
-
-<div align="center">
-
-<h1>Vibesh Mourya</h1>
-
-<h3>Software Developer | AI/ML Enthusiast | Cyber Security Enthusiast</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/PYTHON-1E293B?style=flat-square&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/JAVA-1E293B?style=flat-square&logo=openjdk&logoColor=ED8B00" />
-  <img src="https://img.shields.io/badge/REACT-1E293B?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/AI%2FML-1E293B?style=flat-square&logo=tensorflow&logoColor=FF6F00" />
-</p>
-
-<p>
-  <strong>Focused on secure development &amp; problem-solving</strong>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/vibesh-mourya/">
-    <img src="https://img.shields.io/badge/LINKEDIN-1E293B?style=flat-square&logo=linkedin&logoColor=60A5FA" />
-  </a>
-  <a href="mailto:vibeshstr@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-1E293B?style=flat-square&logo=gmail&logoColor=F87171" />
-  </a>
-  <a href="https://vibesh-mourya-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-1E293B?style=flat-square&logo=google-chrome&logoColor=CBD5E1" />
-  </a>
-  <a href="https://github.com/vibeshmourya">
-    <img src="https://img.shields.io/badge/GITHUB-1E293B?style=flat-square&logo=github&logoColor=E2E8F0" />
-  </a>
-</p>
-
 </div>
-
----
 
 
 ## 📌 Executive Summary
