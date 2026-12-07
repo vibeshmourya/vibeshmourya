@@ -314,21 +314,6 @@ A computer vision-based attendance project that uses facial recognition to ident
 
 <br/>
 
-<!-- PROGRAMMING LANGUAGES -->
-<h3 align="center">💻 Programming Language Distribution</h3>
-
-<p align="center">
-  <a href="https://gitshine.com/stats/vibeshmourya">
-    <img
-      src="https://gitshine.com/card/vibeshmourya?layout=languages&theme=tokyonight"
-      alt="Most Used Programming Languages"
-      width="85%"
-    />
-  </a>
-</p>
-
-<br/>
-
 
 <!-- ======================================== -->
 <!--    CERTIFICATIONS & ACHIEVEMENTS WALL    -->
