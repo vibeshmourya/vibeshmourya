@@ -29,7 +29,7 @@ I am a **Software Developer** focused on building practical, intelligent, and se
 
 - 🔐 **Development Mindset:** Prioritizing secure architecture, clean code, and reliable problem-solving for real-world utility.
 
-- 💡 **Methodology:** Practical hands-on development — building systems, diagnosing failure modes, and continuous iteration.
+- 💡 **Methodology:** Practical hands-on development - building systems, diagnosing failure modes, and continuous iteration.
 
 - 💬 **Ask me about:** Python, OpenCV, Computer Vision, Voice Assistants, Security-focused software, and Web Development.
 
@@ -120,56 +120,8 @@ I am a **Software Developer** focused on building practical, intelligent, and se
 
 ## 🚀 Featured Projects
 
-<!-- <table>
-  <thead>
-    <tr>
-      <th width="40%">Project</th>
-      <th width="40%">Key Capabilities & Tech</th>
-      <th width="20%">Links</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <b>🖼️ AI-Powered Image Editing Application</b>
-        <br><br>
-        <i>Smart image editing platform integrating computer vision algorithms and AI-assisted processing workflows.</i>
-      </td>
-      <td>
-        • Feature-aware image transformations<br>
-        • AI-assisted filtering and enhancements<br>
-        • Intuitive user interface & responsive controls<br>
-        <br>
-        <code>Python</code> <code>Image Processing</code> <code>Machine Learning</code> <code>UI/UX</code>
-      </td>
-      <td>
-        <a href="https://github.com/vibeshmourya/AI-Image-Editing-Enhancement-Studio.git">📂 Repository</a><br>
-        <a href="YOUR_LIVE_DEMO_URL">🌐 Demo</a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>🎙️ Chitti — AI Personal Assistant</b>
-        <br><br>
-        <i>Voice-enabled interactive conversational assistant capable of speech recognition and system automation.</i>
-      </td>
-      <td>
-        • Speech-to-text & real-time voice processing<br>
-        • Dynamic conversational query resolution<br>
-        • Automated task and command execution<br>
-        <br>
-        <code>Python</code> <code>Speech Recognition</code> <code>NLP</code> <code>Automation</code>
-      </td>
-      <td>
-        <a href="YOUR_REPOSITORY_URL">📂 Repository</a><br>
-        <a href="YOUR_LIVE_DEMO_URL">🌐 Demo</a>
-      </td>
-    </tr>
-  </tbody>
-</table> -->
-
 <details>
-<summary><b>🛡️ Prahar — AI-Powered Phishing Detection System</b></summary>
+<summary><b>🛡️ Prahar - AI-Powered Phishing Detection System</b></summary>
 
 An intelligent cybersecurity platform designed to identify and analyze phishing URLs using machine learning and security-focused analysis.
 
@@ -185,7 +137,7 @@ An intelligent cybersecurity platform designed to identify and analyze phishing 
 </details>
 
 <details>
-<summary><b>🍲 Annadhara (FoodBridge) — Surplus Food Rescue Platform</b></summary>
+<summary><b>🍲 Annadhara (FoodBridge) - Surplus Food Rescue Platform</b></summary>
 
 A full-stack food redistribution platform connecting food donors with people and organizations that can make use of surplus food.
 
@@ -201,7 +153,7 @@ A full-stack food redistribution platform connecting food donors with people and
 </details>
 
 <details>
-<summary><b>🎓 QuizLive (Quizora) — Interactive Quiz Platform</b></summary>
+<summary><b>🎓 QuizLive (Quizora) - Interactive Quiz Platform</b></summary>
 
 A web-based quiz application designed to provide an interactive learning and assessment experience.
 
@@ -233,7 +185,7 @@ An intelligent music recommendation platform that recognizes facial expressions 
 </details>
 
 <details>
-<summary><b>🅿️ ITOR — Intelligent Parking Space Allocation System</b></summary>
+<summary><b>🅿️ ITOR - Intelligent Parking Space Allocation System</b></summary>
 
 An optimization-based parking allocation solution designed to improve parking space utilization using mathematical optimization and interactive visualization.
 
@@ -266,7 +218,7 @@ An AI-assisted image processing application designed to simplify image editing t
 </details>
 
 <details>
-<summary><b>🎙️ Chitti — AI Personal Voice Assistant</b></summary>
+<summary><b>🎙️ Chitti - AI Personal Voice Assistant</b></summary>
 
 A voice-enabled personal assistant designed to process spoken commands, understand user queries and perform automated tasks.
 
@@ -297,7 +249,7 @@ A Django-based academic management application designed to support syllabus trac
 </details>
 
 <details>
-<summary><b>📖 ToonTales AI — AI Storytelling Application</b></summary>
+<summary><b>📖 ToonTales AI - AI Storytelling Application</b></summary>
 
 An AI-assisted storytelling application designed to generate engaging stories and accompanying visual illustrations.
 
@@ -363,6 +315,15 @@ I am always open to discussing software engineering opportunities, AI/ML researc
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vibeshmourya)
 
 </div>
+
+## 💻 Most Used Programming Languages
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=vibeshmourya&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"
+    alt="Most Used Programming Languages"
+  />
+</p>
 
 ---
 <!-- <hr/> -->
