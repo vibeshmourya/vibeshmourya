@@ -1,20 +1,3 @@
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:334155,100:1e293b&height=230&section=header&text=Vibesh%20Mourya&fontSize=48&fontColor=f8fafc&fontAlignY=42&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descSize=17&descAlignY=65"
-    width="100%"
-    alt="Vibesh Mourya Developer Header"
-  />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-334155?style=for-the-badge&logo=python&logoColor=38bdf8"/>
-  <img src="https://img.shields.io/badge/Java-334155?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-334155?style=for-the-badge&logo=react&logoColor=61dafb"/>
-  <img src="https://img.shields.io/badge/AI%2FML-334155?style=for-the-badge&logo=tensorflow&logoColor=orange"/>
-</p>
-
----
-
 <div align="center">
 
 # Hi there, I'm Vibesh Mourya 👋
