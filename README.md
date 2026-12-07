@@ -320,7 +320,7 @@ I am always open to discussing software engineering opportunities, AI/ML researc
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=vibeshmourya&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vibeshmourya&theme=tokyonight"
     alt="Most Used Programming Languages"
   />
 </p>
