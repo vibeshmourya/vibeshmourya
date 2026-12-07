@@ -317,24 +317,23 @@ I am always open to discussing software engineering opportunities, AI/ML researc
 </div>
 
 
-<!-- ====================================== -->
-<!--       DEVELOPER ANALYTICS DASHBOARD    -->
-<!-- ====================================== -->
 
-<h2 align="center">📊 Developer Analytics Dashboard</h2>
+<!-- ===================================== -->
+<!--       GITHUB DEVELOPER DASHBOARD      -->
+<!-- ===================================== -->
+
+<h2 align="center">📊 GitHub Developer Analytics</h2>
 
 <p align="center">
-  <i>My coding activity, language distribution and GitHub journey.</i>
+  <i>Tracking my development journey, contributions and technologies.</i>
 </p>
 
-<br/>
-
-<!-- MAIN DASHBOARD -->
+<!-- MAIN ANALYTICS CARD -->
 <p align="center">
   <a href="https://gitshine.com/stats/vibeshmourya">
     <img
       src="https://gitshine.com/card/vibeshmourya?theme=tokyonight"
-      alt="Vibesh Mourya GitHub Analytics Dashboard"
+      alt="GitHub Developer Analytics"
       width="100%"
     />
   </a>
@@ -342,51 +341,36 @@ I am always open to discussing software engineering opportunities, AI/ML researc
 
 <br/>
 
-<!-- QUICK LINKS -->
-<h3 align="center">🔎 Explore My Developer Profile</h3>
+<!-- PROGRAMMING LANGUAGES -->
+<h3 align="center">💻 Programming Language Distribution</h3>
 
 <p align="center">
-  <a href="https://github.com/vibeshmourya">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://github.com/vibeshmourya?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-View%20All-2563EB?style=for-the-badge&logo=github" />
-  </a>
   <a href="https://gitshine.com/stats/vibeshmourya">
-    <img src="https://img.shields.io/badge/Analytics-Full%20Dashboard-7C3AED?style=for-the-badge&logo=googleanalytics" />
+    <img
+      src="https://gitshine.com/card/vibeshmourya?layout=languages&theme=tokyonight"
+      alt="Most Used Programming Languages"
+      width="85%"
+    />
   </a>
 </p>
 
 <br/>
 
-<!-- LANGUAGE DETAILS -->
-<details>
-  <summary><b>💻 Explore Programming Languages</b></summary>
-  <br/>
-  <p align="center">
-    <img
-      src="https://ghstats.dev/api/card?username=vibeshmourya&theme=tokyonight"
-      alt="GitHub Language and Activity Statistics"
-      width="90%"
-    />
-  </p>
-</details>
-
-<!-- PROFILE INFORMATION -->
-<details>
-  <summary><b>📁 Explore My Repositories</b></summary>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/vibeshmourya?tab=repositories">
-      <img src="https://img.shields.io/badge/Explore-All%20Repositories-161B22?style=for-the-badge&logo=github" />
-    </a>
-  </p>
-</details>
+<!-- EXPLORE PROFILE -->
+<h3 align="center">🚀 Explore My GitHub</h3>
 
 <p align="center">
-  <sub>⚡ Automatically updated using public GitHub activity.</sub>
+  <a href="https://github.com/vibeshmourya?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-161B22?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://gitshine.com/stats/vibeshmourya">
+    <img src="https://img.shields.io/badge/Full%20Analytics-View%20Dashboard-6C63FF?style=for-the-badge&logo=googleanalytics"/>
+  </a>
 </p>
 
+<p align="center">
+  <sub>⚡ Statistics are based on publicly available GitHub activity.</sub>
+</p>
 
 ---
 <!-- <hr/> -->
