@@ -324,59 +324,6 @@ A computer vision-based attendance project that uses facial recognition to ident
 **Tech Stack:** Python, OpenCV, Computer Vision.
 
 </details>
-<details>
-<summary><b>🎙️ 9. Chitti — AI Personal Voice Assistant</b></summary>
-
-A voice-enabled personal assistant designed to process spoken commands, understand user queries and perform automated tasks.
-
-**Key Features:**
-- Speech recognition and voice interaction.
-- Speech-to-text processing.
-- Conversational query handling.
-- Automated command execution.
-- Voice-driven assistant workflows.
-
-**Tech Stack:** Python, Speech Recognition, NLP, pyttsx3, Automation.
-</details>
-
-<details>
-<summary><b>📚 10. Academic Syllabus Tracker</b></summary>
-
-A Django-based academic management application designed to support syllabus tracking and academic administration.
-
-**Key Features:**
-- Academic syllabus tracking.
-- Role-oriented dashboard functionality.
-- Academic course management workflows.
-- Database-backed application architecture.
-
-**Tech Stack:** Python, Django, SQLite, HTML, CSS, JavaScript.
-</details>
-<details>
-<summary><b>📖 11. ToonTales AI — AI Storytelling Application</b></summary>
-
-An AI-assisted storytelling application designed to generate engaging stories and accompanying visual illustrations.
-
-**Key Features:**
-- AI-powered story generation.
-- Automated illustration generation.
-- Interactive storytelling experience.
-- Integration with generative AI services.
-
-**Tech Stack:** Python, Streamlit, Google Gemini API, Pollinations AI.
-</details>
-<details>
-<summary><b>👁️ 12. Facial Recognition Attendance System</b></summary>
-A computer vision-based attendance project that uses facial recognition to identify individuals and automate attendance recording.
-
-**Key Features:**
-- Face detection and recognition.
-- Automated attendance identification.
-- Computer vision-based processing.
-
-**Tech Stack:** Python, OpenCV, Computer Vision.
-
-</details>
 
 
 ---
