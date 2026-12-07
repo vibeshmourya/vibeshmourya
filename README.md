@@ -168,9 +168,6 @@ I am a **Software Developer** focused on building practical, intelligent, and se
   </tbody>
 </table> -->
 
-
-## 🚀 Featured Projects
-
 <details>
 <summary><b>🛡️ Prahar — AI-Powered Phishing Detection System</b></summary>
 
