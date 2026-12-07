@@ -168,29 +168,29 @@ I am a **Software Developer** focused on building practical, intelligent, and se
   </tbody>
 </table> -->
 
+
+## 🚀 Featured Projects
+
 <details>
-<summary><b>🚀 Explore All My Technical Projects</b></summary>
-
-<br>
-
-### 🛡️ 1. Prahar — AI-Powered Phishing Detection System
+<summary><b>🛡️ Prahar — AI-Powered Phishing Detection System</b></summary>
 
 An intelligent cybersecurity platform designed to identify and analyze phishing URLs using machine learning and security-focused analysis.
 
 **Key Features:**
 - Machine learning-based phishing URL classification.
 - XGBoost-based detection model.
-- URL analysis and suspicious pattern identification.
-- Backend integration with a dedicated ML service.
-- Security-focused architecture and API integration.
+- Suspicious URL pattern identification.
+- Dedicated ML service integration.
+- Security-focused API architecture.
 
 **Tech Stack:** Python, Scikit-Learn, XGBoost, FastAPI, Java, Spring Boot, MySQL.
 
----
+</details>
 
-### 🍲 2. Annadhara (FoodBridge) — Surplus Food Rescue Platform
+<details>
+<summary><b>🍲 Annadhara (FoodBridge) — Surplus Food Rescue Platform</b></summary>
 
-A full-stack food redistribution platform connecting food donors with people and organizations that can make use of surplus food, helping reduce food wastage.
+A full-stack food redistribution platform connecting food donors with people and organizations that can make use of surplus food.
 
 **Key Features:**
 - Surplus food listing and discovery.
@@ -201,9 +201,10 @@ A full-stack food redistribution platform connecting food donors with people and
 
 **Tech Stack:** React, Node.js, Express.js, MongoDB Atlas, JavaScript.
 
----
+</details>
 
-### 🎓 3. QuizLive (Quizora) — Interactive Quiz Platform
+<details>
+<summary><b>🎓 QuizLive (Quizora) — Interactive Quiz Platform</b></summary>
 
 A web-based quiz application designed to provide an interactive learning and assessment experience.
 
@@ -216,9 +217,10 @@ A web-based quiz application designed to provide an interactive learning and ass
 
 **Tech Stack:** React, Tailwind CSS, Java, Spring Boot.
 
----
+</details>
 
-### 🎭 4. Emotion-Based AI Music Recommendation System
+<details>
+<summary><b>🎭 Emotion-Based AI Music Recommendation System</b></summary>
 
 An intelligent music recommendation platform that recognizes facial expressions using a CNN-based model and recommends music according to the detected emotional state.
 
@@ -227,59 +229,30 @@ An intelligent music recommendation platform that recognizes facial expressions 
 - CNN-based emotion classification.
 - Mood-based music recommendations.
 - Dynamic music player interface.
-- Glassmorphic web UI.
+- Glassmorphic web interface.
 
 **Tech Stack:** Python, CNN, Deep Learning, Computer Vision, Web Technologies.
 
----
+</details>
 
-### 🎥 5. Garud Drishti — AI-Based Intelligent Video Analytics Platform
+<details>
+<summary><b>🅿️ ITOR — Intelligent Parking Space Allocation System</b></summary>
 
-An AI-powered video surveillance and analytics platform designed to identify suspicious activities and potential security threats using existing CCTV infrastructure.
-
-**Key Features:**
-- Real-time object detection using YOLO11.
-- Multi-object tracking using ByteTrack.
-- Intrusion and loitering detection.
-- Tripwire and night-movement analysis.
-- Explainable risk scoring and alert generation.
-- Evidence snapshot capture and storage.
-- Real-time operator dashboard and alert acknowledgment.
-
-**Tech Stack:** Python, Flask, React, Tailwind CSS, YOLO11, ByteTrack, OpenCV, Flask-SocketIO, MySQL, SQLite.
-
----
-
-### ⚖️ 6. NYAYA MITRA — AI-Powered Multilingual Legal Notice Assistant
-
-An AI-powered project concept focused on making legal and government notices easier to understand through multilingual assistance and accessible communication.
-
-**Key Focus Areas:**
-- Simplifying complex legal and government notices.
-- Multilingual communication and accessibility.
-- AI-assisted information processing.
-- Improving access to public information.
-
-**Project Domain:** Artificial Intelligence, NLP, Multilingual Systems, Legal Technology.
-
----
-
-### 🅿️ 7. ITOR — Intelligent Parking Space Allocation System
-
-An optimization-based parking allocation solution designed to improve parking space utilization through mathematical optimization and interactive data visualization.
+An optimization-based parking allocation solution designed to improve parking space utilization using mathematical optimization and interactive visualization.
 
 **Key Features:**
 - Intelligent parking space allocation.
-- Optimization using Integer Linear Programming (ILP).
+- Integer Linear Programming (ILP).
 - Interactive Streamlit dashboard.
 - Data-driven allocation visualization.
 - Parking resource utilization analysis.
 
 **Tech Stack:** Python, Streamlit, Integer Linear Programming, Data Analytics.
 
----
+</details>
 
-### 🖼️ 8. AI Image Editing & Enhancement Studio
+<details>
+<summary><b>🖼️ AI Image Editing & Enhancement Studio</b></summary>
 
 An AI-assisted image processing application designed to simplify image editing through intelligent transformations and enhancement workflows.
 
@@ -288,11 +261,73 @@ An AI-assisted image processing application designed to simplify image editing t
 - Feature-aware image transformations.
 - AI-assisted filtering and processing.
 - Interactive editing interface.
-- Image processing workflow optimization.
 
 **Tech Stack:** Python, OpenCV, Image Processing, Machine Learning.
 
-**Repository:** [AI Image Editing & Enhancement Studio](https://github.com/vibeshmourya/AI-Image-Editing-Enhancement-Studio)
+**Repository:** [View Project](https://github.com/vibeshmourya/AI-Image-Editing-Enhancement-Studio)
+
+</details>
+
+<details>
+<summary><b>🎙️ Chitti — AI Personal Voice Assistant</b></summary>
+
+A voice-enabled personal assistant designed to process spoken commands, understand user queries and perform automated tasks.
+
+**Key Features:**
+- Speech recognition and voice interaction.
+- Speech-to-text processing.
+- Conversational query handling.
+- Automated command execution.
+- Voice-driven assistant workflows.
+
+**Tech Stack:** Python, Speech Recognition, NLP, pyttsx3, Automation.
+
+</details>
+
+<details>
+<summary><b>📚 Academic Syllabus Tracker</b></summary>
+
+A Django-based academic management application designed to support syllabus tracking and academic administration.
+
+**Key Features:**
+- Academic syllabus tracking.
+- Role-oriented dashboards.
+- Course management workflows.
+- Database-backed application architecture.
+
+**Tech Stack:** Python, Django, SQLite, HTML, CSS, JavaScript.
+
+</details>
+
+<details>
+<summary><b>📖 ToonTales AI — AI Storytelling Application</b></summary>
+
+An AI-assisted storytelling application designed to generate engaging stories and accompanying visual illustrations.
+
+**Key Features:**
+- AI-powered story generation.
+- Automated illustration generation.
+- Interactive storytelling experience.
+- Generative AI integration.
+
+**Tech Stack:** Python, Streamlit, Google Gemini API, Pollinations AI.
+
+</details>
+
+<details>
+<summary><b>👁️ Facial Recognition Attendance System</b></summary>
+
+A computer vision-based attendance project that uses facial recognition to identify individuals and automate attendance recording.
+
+**Key Features:**
+- Face detection and recognition.
+- Automated attendance identification.
+- Computer vision-based processing.
+
+**Tech Stack:** Python, OpenCV, Computer Vision.
+
+</details>
+
 
 ---
 
