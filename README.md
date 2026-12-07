@@ -325,7 +325,7 @@ A computer vision-based attendance project that uses facial recognition to ident
 
 </details>
 <details>
-  ### 🎙️ 9. Chitti — AI Personal Voice Assistant
+<summary><b>🎙️ 9. Chitti — AI Personal Voice Assistant</b></summary>
 
 A voice-enabled personal assistant designed to process spoken commands, understand user queries and perform automated tasks.
 
@@ -340,7 +340,7 @@ A voice-enabled personal assistant designed to process spoken commands, understa
 </details>
 
 <details>
-  ### 📚 10. Academic Syllabus Tracker
+<summary><b>📚 10. Academic Syllabus Tracker</b></summary>
 
 A Django-based academic management application designed to support syllabus tracking and academic administration.
 
@@ -353,7 +353,7 @@ A Django-based academic management application designed to support syllabus trac
 **Tech Stack:** Python, Django, SQLite, HTML, CSS, JavaScript.
 </details>
 <details>
-  ### 📖 11. ToonTales AI — AI Storytelling Application
+<summary><b>📖 11. ToonTales AI — AI Storytelling Application</b></summary>
 
 An AI-assisted storytelling application designed to generate engaging stories and accompanying visual illustrations.
 
@@ -366,8 +366,7 @@ An AI-assisted storytelling application designed to generate engaging stories an
 **Tech Stack:** Python, Streamlit, Google Gemini API, Pollinations AI.
 </details>
 <details>
-### 👁️ 12. Facial Recognition Attendance System
-
+<summary><b>👁️ 12. Facial Recognition Attendance System</b></summary>
 A computer vision-based attendance project that uses facial recognition to identify individuals and automate attendance recording.
 
 **Key Features:**
