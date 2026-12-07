@@ -329,13 +329,112 @@ A computer vision-based attendance project that uses facial recognition to ident
 
 <br/>
 
+
+<!-- ======================================== -->
+<!--    CERTIFICATIONS & ACHIEVEMENTS WALL    -->
+<!-- ======================================== -->
+
+<h2 align="center">🏆 Certifications & Achievements</h2>
+
+<p align="center">
+  <i>Continuous learning, technical growth and professional development.</i>
+</p>
+
+<h3 align="center">📜 Professional Certifications</h3>
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+  <a href="./assets/certificates/digital-101-journey.webp">
+    <img src="./assets/certificates/digital-101-journey.webp"
+         width="100%" alt="Digital 101 Journey Certificate"/>
+  </a>
+  <b>Digital 101 Journey</b><br/>
+  FutureSkills Prime · NASSCOM · AICTE<br/>
+  <sub>December 2022</sub>
+</td>
+<td align="center" width="50%">
+  <a href="./assets/certificates/ethical-hacking-tutedude.webp">
+    <img src="./assets/certificates/ethical-hacking-tutedude.webp"
+         width="100%" alt="Ethical Hacking Certificate"/>
+  </a>
+  <b>Ethical Hacking</b><br/>
+  Tutedude<br/>
+  <sub>March 2026</sub>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+  <a href="./assets/certificates/java-programming-fundamentals.webp">
+    <img src="./assets/certificates/java-programming-fundamentals.webp"
+         width="100%" alt="Java Programming Fundamentals Certificate"/>
+  </a>
+  <b>Java Programming Fundamentals</b><br/>
+  Infosys Springboard<br/>
+  <sub>March 2026</sub>
+</td>
+<td align="center" width="50%">
+  <a href="./assets/certificates/nptel-knowledge-management.webp">
+    <img src="./assets/certificates/nptel-knowledge-management.webp"
+         width="100%" alt="NPTEL Knowledge Management Certificate"/>
+  </a>
+  <b>Knowledge Management — Elite</b><br/>
+  NPTEL · IIT Kharagpur<br/>
+  <sub>July–September 2026 · Score: 70%</sub>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+  <a href="./assets/certificates/python-programming-geeksforgeeks.webp">
+    <img src="./assets/certificates/python-programming-geeksforgeeks.webp"
+         width="100%" alt="Python Programming Certificate"/>
+  </a>
+  <b>Python Programming</b><br/>
+  GeeksforGeeks<br/>
+  <sub>6-Week Self-Paced Course</sub>
+</td>
+<td align="center" width="50%">
+  <a href="./assets/certificates/unnati-soft-skills-certificate.webp">
+    <img src="./assets/certificates/unnati-soft-skills-certificate.webp"
+         width="100%" alt="Unnati Soft Skills Certificate"/>
+  </a>
+  <b>Soft Skills Development</b><br/>
+  SGBS Unnati Foundation<br/>
+  <sub>November–December 2024</sub>
+</td>
+</tr>
+</table>
+
+<h3 align="center">🎓 Workshops & Technical Participation</h3>
+
+<table align="center">
+<tr>
+<td align="center">
+  <a href="./assets/certificates/blockchain-trilemma-certificate.webp">
+    <img src="./assets/certificates/blockchain-trilemma-certificate.webp"
+         width="85%" alt="Blockchain Trilemma Participation Certificate"/>
+  </a>
+  <br/>
+  <b>The Blockchain Trilemma</b><br/>
+  Presidency University · PencilBitz<br/>
+  <sub>December 2025 · Certificate of Participation</sub>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <i>Committed to continuous learning and building practical skills.</i>
+</p>
+
 ---
 <!-- <hr/> -->
 ## 💭 Engineering Philosophy
 
 > ### *"Build. Break. Learn. Improve. Repeat."*
 >
-> I believe the strongest software is built through deliberate hands-on engineering — embracing complex problems, dissecting edge cases and failure modes, and continuously iterating toward secure, robust, and impactful solutions.
+> I believe the strongest software is built through deliberate hands-on engineering - embracing complex problems, dissecting edge cases and failure modes, and continuously iterating toward secure, robust, and impactful solutions.
 
 ---
 
