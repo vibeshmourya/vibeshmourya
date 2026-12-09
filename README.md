@@ -291,31 +291,6 @@ A computer vision-based attendance project that uses facial recognition to ident
 └── 🏗️ Scalable Microservice Architectures & Cloud Deployments
 ```
 
----
-<!-- ===================================== -->
-<!--       GITHUB DEVELOPER DASHBOARD      -->
-<!-- ===================================== -->
-
-<h2 align="center">📊 GitHub Developer Analytics</h2>
-
-<p align="center">
-  <i>Tracking my development journey, contributions and technologies.</i>
-</p>
-
-<!-- MAIN ANALYTICS CARD -->
-<p align="center">
-  <a href="https://gitshine.com/stats/vibeshmourya">
-    <img
-      src="https://gitshine.com/card/vibeshmourya?theme=tokyonight"
-      alt="GitHub Developer Analytics"
-      width="100%"
-    />
-  </a>
-</p>
-
-<br/>
-
-
 <!-- ======================================== -->
 <!--    CERTIFICATIONS & ACHIEVEMENTS WALL    -->
 <!-- ======================================== -->
