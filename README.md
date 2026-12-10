@@ -365,16 +365,17 @@ A computer vision-based attendance project that uses facial recognition to ident
 
 <h3 align="center">🎓 Workshops & Technical Participation</h3>
 
-<table align="center">
+<table align="center" width="100%">
 <tr>
-<td align="center">
+<td align="center" width="50%">
   <a href="./assets/blockchain-trilemma-certificate.png">
-    <img src="./assets/blockchain-trilemma-certificate.png" width="85%" alt="Blockchain Trilemma Certificate"/>
+    <img src="./assets/blockchain-trilemma-certificate.png" width="100%" alt="Blockchain Trilemma Certificate"/>
   </a>
   <br/><b>The Blockchain Trilemma</b><br/>
   Presidency University · PencilBitz<br/>
   <sub>December 2025 · Certificate of Participation</sub>
 </td>
+
 <td align="center" width="50%">
   <a href="./assets/Mernova.png">
     <img src="./assets/Mernova.png" width="100%" alt="MERNOVA X Project Expo 2026 Certificate"/>
@@ -382,9 +383,6 @@ A computer vision-based attendance project that uses facial recognition to ident
   <br/><b>MERNOVA X Project Expo 2026</b><br/>
   Presidency University · PSIS & GEN AI Club<br/>
   <sub>December 2026 · Certificate of Participation</sub>
-</td>
-<td align="center" width="50%">
-  <!-- Add your next certificate here -->
 </td>
 </tr>
 </table>
