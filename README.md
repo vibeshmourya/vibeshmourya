@@ -376,6 +376,19 @@ A computer vision-based attendance project that uses facial recognition to ident
   <sub>December 2025 · Certificate of Participation</sub>
 </td>
 </tr>
+<tr>
+<td align="center" width="50%">
+  <a href="./assets/Mernova.png">
+    <img src="./assets/Mernova.png" width="100%" alt="MERNOVA X Project Expo 2026 Certificate"/>
+  </a>
+  <br/><b>MERNOVA X Project Expo 2026</b><br/>
+  Presidency University · PSIS & GEN AI Club<br/>
+  <sub>December 2026 · Certificate of Participation</sub>
+</td>
+<td align="center" width="50%">
+  <!-- Add your next certificate here -->
+</td>
+</tr>
 </table>
 
 <p align="center">
