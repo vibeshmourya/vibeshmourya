@@ -375,8 +375,6 @@ A computer vision-based attendance project that uses facial recognition to ident
   Presidency University · PencilBitz<br/>
   <sub>December 2025 · Certificate of Participation</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
   <a href="./assets/Mernova.png">
     <img src="./assets/Mernova.png" width="100%" alt="MERNOVA X Project Expo 2026 Certificate"/>
